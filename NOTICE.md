@@ -1,0 +1,2 @@
+# Luxe Web
+Independent prototype inspired by [Luxe](https://github.com/davidmarinangeli/Luxe), by David Marinangeli (MIT). Not affiliated with SharkNinja. Initial prototype uses independently written HTML, CSS and JavaScript. Original copyright and license must be retained when porting original code.
